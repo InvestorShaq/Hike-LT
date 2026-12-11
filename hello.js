@@ -1,4 +1,6 @@
-﻿const place = process.argv[2] || "somewhere new"
-console.log("Next hike: " + place)
-console.log("Pack water!")
-console.log("Check the weather before you go!")
+﻿const pc = require("picocolors")
+
+const place = process.argv[2] || "somewhere new"
+console.log(pc.green("Next hike: ") + pc.bold(place))
+console.log(pc.yellow("Pack water!"))
+console.log(pc.magenta("Check the weather before you go!"))

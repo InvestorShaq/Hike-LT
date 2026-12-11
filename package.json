@@ -1,0 +1,24 @@
+{
+  "name": "hike-lt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hello.js",
+  "scripts": {
+    "start": "node hello.js Trakai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InvestorShaq/Hike-LT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/InvestorShaq/Hike-LT/issues"
+  },
+  "homepage": "https://github.com/InvestorShaq/Hike-LT#readme",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}
