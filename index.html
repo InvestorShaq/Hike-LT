@@ -3,30 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hike-LT</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Outing planner – coming soon | Hike-LT</title>
+  <meta name="description" content="Plan hikes and day outings around Lithuania. Coming soon.">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: system-ui, sans-serif;
+      color: #f4f1ea;
+      background:
+        radial-gradient(circle at 50% 120%, #4a7c55 0%, transparent 60%),
+        linear-gradient(180deg, #1d3a25 0%, #2f5d3a 100%);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      opacity: 0.8;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(244, 241, 234, 0.4);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4.2rem);
+      line-height: 1.05;
+      margin: 0 0 1rem;
+    }
+
+    .lead {
+      max-width: 32rem;
+      font-size: 1.15rem;
+      line-height: 1.55;
+      opacity: 0.9;
+      margin: 0 0 2.5rem;
+    }
+
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+    }
+
+    .features li {
+      background: rgba(244, 241, 234, 0.1);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .link {
+      color: #f4f1ea;
+      font-weight: 600;
+      text-underline-offset: 4px;
+    }
+
+    .hills {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    footer {
+      background: #14281a;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
-  <header>
-    <h1>Hike-LT</h1>
-    <p>Hiking spots in Lithuania</p>
-  </header>
-
   <main>
-    <article class="spot">
-      <h2>Curonian Spit</h2>
-      <p>Huge sand dunes and pine forest between the lagoon and the Baltic Sea.</p>
-    </article>
-
-    <article class="spot">
-      <h2>Trakai</h2>
-      <p>Lakeside trails around the island castle, close to Vilnius.</p>
-    </article>
-
-    <article class="spot">
-      <h2>Aukštaitija National Park</h2>
-      <p>Lakes, forests and old wooden villages in the northeast.</p>
-    </article>
+    <div class="logo">Hike-LT</div>
+    <span class="badge">Coming soon</span>
+    <h1>Outing planner</h1>
+    <p class="lead">
+      Pick a spot, choose a day, and get a simple plan for your next hike
+      or day trip around Lithuania.
+    </p>
+    <ul class="features">
+      <li>🌲 Trails &amp; spots</li>
+      <li>🌤️ Weather check</li>
+      <li>🎒 Packing list</li>
+    </ul>
+    <a class="link" href="spots.html">See our favourite hiking spots →</a>
   </main>
+
+  <svg class="hills" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#24452d" d="M0 90 C240 30 420 130 720 70 C1000 15 1200 110 1440 60 V160 H0Z"/>
+    <path fill="#14281a" d="M0 130 C300 80 520 150 820 110 C1100 75 1280 140 1440 115 V160 H0Z"/>
+  </svg>
+  <footer>© 2026 Hike-LT</footer>
 </body>
 </html>
