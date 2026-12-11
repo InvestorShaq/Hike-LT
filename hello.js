@@ -1,0 +1,2 @@
+﻿const place = process.argv[2] || "somewhere new"
+console.log("Next hike: " + place)
